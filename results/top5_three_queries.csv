@@ -1,0 +1,16 @@
+query_id,rank,before_image,before_label,before_cosine,after_image,after_label,after_inliers
+keble_4,1,oxford_002707,Bad,0.789585292339325,keble_000028,Good,653
+keble_4,2,pitt_rivers_000127,Bad,0.7881886959075928,keble_000245,Good,30
+keble_4,3,new_000483,Bad,0.7877194285392761,oxford_002501,Good,16
+keble_4,4,keble_000055,Good,0.74554044008255,keble_000055,Good,12
+keble_4,5,ashmolean_000168,Bad,0.7431600093841553,keble_000016,OK,11
+balliol_1,1,balliol_000051,Good,0.7852762937545776,balliol_000051,Good,1557
+balliol_1,2,radcliffe_camera_000021,Bad,0.5902108550071716,oxford_001753,OK,178
+balliol_1,3,radcliffe_camera_000276,Bad,0.5716044902801514,balliol_000194,Good,103
+balliol_1,4,oxford_001483,Bad,0.5696223974227905,balliol_000167,OK,37
+balliol_1,5,radcliffe_camera_000530,Bad,0.5692017078399658,balliol_000075,Good,27
+all_souls_1,1,all_souls_000013,Good,0.9657183885574341,all_souls_000013,Good,2115
+all_souls_1,2,all_souls_000055,Good,0.5913630127906799,all_souls_000055,Good,19
+all_souls_1,3,christ_church_000396,Bad,0.585826575756073,all_souls_000103,OK,14
+all_souls_1,4,all_souls_000103,OK,0.5629991888999939,all_souls_000093,OK,14
+all_souls_1,5,christ_church_001001,Bad,0.5601809620857239,all_souls_000150,Good,13

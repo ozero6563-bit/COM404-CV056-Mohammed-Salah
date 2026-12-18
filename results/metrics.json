@@ -1,0 +1,108 @@
+{
+  "dataset": "Oxford Buildings (5k)",
+  "num_images": 5063,
+  "num_queries": 55,
+  "total_sift_descriptors": 10375621,
+  "mean_descriptors_per_image": 2049.302982421489,
+  "max_features_per_image": 2500,
+  "ransac_config": {
+    "top_m": 100,
+    "ratio_thresh": 0.78,
+    "ransac_thresh": 6.0,
+    "min_inliers": 6,
+    "model": "homography"
+  },
+  "best_k": 2000,
+  "best_mAP_before_reranking": 0.23048180756205214,
+  "best_mAP_after_reranking": 0.35205535859741915,
+  "best_mAP_gain": 0.12157355103536702,
+  "selected_demo_queries": [
+    "keble_4",
+    "balliol_1",
+    "all_souls_1"
+  ],
+  "vocab_sweep": [
+    {
+      "k": 2000,
+      "mAP_before": 0.23048180756205214,
+      "mAP_after": 0.35205535859741915,
+      "mAP_gain": 0.12157355103536702,
+      "active_words": 1993,
+      "total_postings": 4742284,
+      "mean_posting_len": 2371.142,
+      "matrix_density": 0.4683274738297452,
+      "mean_query_ms": 38.32407636364017,
+      "mean_rerank_ms": 3597.5565654545508,
+      "vocab_time_s": 105.64965649999999,
+      "index_time_s": 1.821002099999987
+    }
+  ],
+  "per_landmark_best_k": [
+    {
+      "landmark": "all_souls",
+      "mAP_before": 0.3299402150730783,
+      "mAP_after": 0.3880723188672317,
+      "gain": 0.0581321037941534
+    },
+    {
+      "landmark": "ashmolean",
+      "mAP_before": 0.13002968967194423,
+      "mAP_after": 0.18729492229078773,
+      "gain": 0.0572652326188435
+    },
+    {
+      "landmark": "balliol",
+      "mAP_before": 0.15125554030222763,
+      "mAP_after": 0.27754479400375714,
+      "gain": 0.12628925370152952
+    },
+    {
+      "landmark": "bodleian",
+      "mAP_before": 0.14162793568327126,
+      "mAP_after": 0.2155727084925844,
+      "gain": 0.07394477280931314
+    },
+    {
+      "landmark": "christ_church",
+      "mAP_before": 0.1841868251945345,
+      "mAP_after": 0.23796494317275824,
+      "gain": 0.05377811797822374
+    },
+    {
+      "landmark": "cornmarket",
+      "mAP_before": 0.143515680000409,
+      "mAP_after": 0.2479205389969114,
+      "gain": 0.1044048589965024
+    },
+    {
+      "landmark": "hertford",
+      "mAP_before": 0.25948802072650545,
+      "mAP_after": 0.4491202209790222,
+      "gain": 0.18963220025251676
+    },
+    {
+      "landmark": "keble",
+      "mAP_before": 0.35520112782048974,
+      "mAP_after": 0.9163563552511306,
+      "gain": 0.5611552274306408
+    },
+    {
+      "landmark": "magdalen",
+      "mAP_before": 0.04566988924706246,
+      "mAP_after": 0.04925042761771199,
+      "gain": 0.003580538370649533
+    },
+    {
+      "landmark": "pitt_rivers",
+      "mAP_before": 0.30725049362226436,
+      "mAP_after": 0.4019854131075748,
+      "gain": 0.09473491948531043
+    },
+    {
+      "landmark": "radcliffe_camera",
+      "mAP_before": 0.4871344658407869,
+      "mAP_after": 0.5015263017921396,
+      "gain": 0.014391835951352738
+    }
+  ]
+}
